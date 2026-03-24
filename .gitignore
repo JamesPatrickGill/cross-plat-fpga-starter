@@ -1,0 +1,25 @@
+# Vivado project files (wherever created)
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.srcs/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+
+# iCE40 build artifacts
+ice40/*.json
+ice40/*.asc
+ice40/*.bin
+ice40/*.vvp
+
+# Simulation
+*.vcd
+*.vvp

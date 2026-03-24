@@ -1,0 +1,9 @@
+# iCE40 Pin Constraints
+# Update these pin numbers to match your specific iCE40 board
+# Format: set_io signal_name pin_number
+
+# Example (adjust pins for your board):
+#set_io led[0] 99
+#set_io led[1] 98
+#set_io sw[0]  10
+#set_io sw[1]  11
